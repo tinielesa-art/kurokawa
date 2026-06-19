@@ -1,0 +1,450 @@
+
+<!DOCTYPE html>
+
+<html class="dark" lang="zh-Hant"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>BECAUSE IT'S THERE | Art Installation Proposal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #0a0a08;
+            color: #e5e2de;
+            scroll-behavior: smooth;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .corridor-gradient {
+            background: linear-gradient(to bottom, rgba(20, 19, 17, 0) 0%, rgba(255, 252, 255, 0.03) 50%, rgba(20, 19, 17, 0) 100%);
+        }
+        .light-beam {
+            box-shadow: 0 0 120px 20px rgba(228, 194, 127, 0.05);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#d0c5b5",
+                        "on-background": "#e5e2de",
+                        "outline-variant": "#4d4639",
+                        "inverse-primary": "#745b22",
+                        "tertiary-fixed": "#baeaff",
+                        "deep-shadow": "#050504",
+                        "surface": "#141311",
+                        "surface-container-high": "#2a2a27",
+                        "outline": "#998f81",
+                        "on-secondary": "#31302b",
+                        "structural-line": "rgba(255, 255, 255, 0.1)",
+                        "on-tertiary-fixed-variant": "#0f4d60",
+                        "on-error-container": "#ffdad6",
+                        "on-secondary-container": "#b8b5ad",
+                        "error": "#ffb4ab",
+                        "surface-dim": "#141311",
+                        "secondary": "#cac6be",
+                        "surface-bright": "#3a3936",
+                        "tertiary-container": "#b3e8ff",
+                        "primary-fixed": "#ffdf9f",
+                        "primary": "#fffcff",
+                        "surface-container-highest": "#353532",
+                        "secondary-fixed": "#e6e2da",
+                        "tertiary": "#fbfdff",
+                        "on-primary-fixed": "#261a00",
+                        "on-tertiary-container": "#34697d",
+                        "surface-tint": "#e4c27f",
+                        "on-primary-container": "#795f26",
+                        "background": "#141311",
+                        "surface-container": "#20201d",
+                        "tertiary-fixed-dim": "#9acee5",
+                        "on-primary": "#402d00",
+                        "on-tertiary": "#003544",
+                        "secondary-container": "#484741",
+                        "secondary-fixed-dim": "#cac6be",
+                        "inverse-surface": "#e5e2de",
+                        "inverse-on-surface": "#31302e",
+                        "on-secondary-fixed": "#1c1c17",
+                        "surface-variant": "#353532",
+                        "on-primary-fixed-variant": "#5a430b",
+                        "surface-container-lowest": "#0e0e0c",
+                        "on-tertiary-fixed": "#001f29",
+                        "on-surface": "#e5e2de",
+                        "primary-fixed-dim": "#e4c27f",
+                        "on-secondary-fixed-variant": "#484741",
+                        "on-error": "#690005",
+                        "surface-container-low": "#1c1c19",
+                        "error-container": "#93000a",
+                        "primary-container": "#ffdc96"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "card-padding": "32px",
+                        "section-gap": "160px",
+                        "margin-safe": "64px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Noto Serif TC"],
+                        "display-xl": ["Noto Serif TC"],
+                        "label-caps": ["Noto Serif TC"],
+                        "body-sm": ["Noto Serif TC"],
+                        "headline-lg": ["Noto Serif TC"],
+                        "body-lg": ["Noto Serif TC"],
+                        "title-md": ["Noto Serif TC"],
+                        "emphasis-italic": ["Georgia"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "display-xl": ["72px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-caps": ["12px", {"lineHeight": "1.0", "letterSpacing": "0.2em", "fontWeight": "600"}],
+                        "body-sm": ["14px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.8", "fontWeight": "400"}],
+                        "title-md": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "emphasis-italic": ["20px", {"lineHeight": "1.8", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300&amp;display=swap" rel="stylesheet"/>
+<style>
+/* ══════════════════════════════════
+   OPTIMIZED DYNAMIC LIGHTING SYSTEM
+══════════════════════════════════ */
+
+/* Global Background Transition */
+body {
+  background: linear-gradient(to bottom,
+    #08080a 0%,    /* Warm black start */
+    #08080c 25%,
+    #070b10 50%,   /* Deep blue-black core */
+    #0a0c0e 70%,
+    #0b0a08 85%,
+    #0d0b07 100%   /* Warm amber-black end */
+  ) fixed !important;
+}
+
+/* ── Layer 1: Crepuscular Rays (Jesus Light) ── */
+.crepuscular-rays {
+  position: absolute;
+  top: -10%; left: 50%;
+  transform: translateX(-50%);
+  width: 150vw; height: 120vh;
+  pointer-events: none;
+  z-index: 0;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  mix-blend-mode: screen;
+}
+
+.ray {
+  position: absolute;
+  top: 0;
+  width: 250px;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(235, 240, 245, 0.12) 0%, rgba(255, 245, 220, 0.04) 60%, transparent 100%);
+  filter: blur(50px);
+  transform-origin: top center;
+  animation: rayFlow var(--rd) ease-in-out infinite alternate;
+}
+
+@keyframes rayFlow {
+  0% { transform: translateY(-5%) scaleY(0.95) rotate(var(--rot)); opacity: 0.5; }
+  100% { transform: translateY(5%) scaleY(1.05) rotate(var(--rot)); opacity: 0.9; }
+}
+
+/* ── Layer 2: Parallax Starfield (Depth Enhancement) ── */
+.star-layer {
+  position: absolute;
+  inset: 0;
+}
+.star-particle {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(210, 228, 255, 0.9);
+  animation: twinkle var(--sd, 4s) ease-in-out infinite alternate;
+  box-shadow: 0 0 var(--glow, 2px) rgba(210, 228, 255, 0.6);
+}
+
+@keyframes twinkle {
+  0%   { opacity: 0.1; transform: scale(0.6); }
+  100% { opacity: 1;   transform: scale(1.2); }
+}
+
+/* ── Layer 3: Precision Architectural Lighting ── */
+.origin-bg-texture {
+  position: absolute;
+  inset: 0;
+  opacity: 0.05;
+  z-index: 0;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(45deg, transparent, transparent 2px, rgba(255,255,255,0.1) 2px, rgba(255,255,255,0.1) 4px);
+  filter: blur(1px);
+}
+
+.vertical-lamp-container {
+  position: absolute;
+  top: 10%; right: 5%;
+  height: 80%;
+  width: 150px;
+  pointer-events: none;
+  z-index: 1;
+  display: flex;
+  justify-content: space-around;
+  opacity: 0.8;
+}
+
+.vertical-lamp {
+  position: relative;
+  width: 6px;
+  height: 60%;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 
+    0 0 10px rgba(255, 240, 210, 0.9),
+    0 0 30px rgba(255, 230, 180, 0.6),
+    0 0 60px rgba(255, 220, 150, 0.3);
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.vertical-lamp:nth-child(1) { height: 75%; transform: translateY(-5%); }
+.vertical-lamp:nth-child(2) { height: 65%; transform: translateY(15%); }
+.vertical-lamp:nth-child(3) { height: 55%; transform: translateY(5%); }
+
+.wall-reflection {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 60px; height: 110%;
+  background: linear-gradient(90deg, transparent, rgba(255,240,210,0.15), transparent);
+  filter: blur(15px);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1.2s ease, transform 1.2s ease;
+}
+.reveal.in-view { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body class="bg-background selection:bg-surface-tint selection:text-on-primary-fixed">
+<!-- Layer 1: Crepuscular Rays -->
+<div aria-hidden="true" class="crepuscular-rays">
+<div class="ray" style="--rot: -25deg; --rd: 16s;"></div>
+<div class="ray" style="--rot: -12deg; --rd: 22s; width: 350px;"></div>
+<div class="ray" style="--rot: 0deg; --rd: 18s; width: 400px; opacity: 0.8;"></div>
+<div class="ray" style="--rot: 12deg; --rd: 24s; width: 300px;"></div>
+<div class="ray" style="--rot: 25deg; --rd: 19s;"></div>
+</div>
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex items-center px-gutter h-16 bg-surface/90 backdrop-blur-md border-b border-structural-line">
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary transition-opacity active:opacity-80" data-icon="menu">menu</button>
+<span class="font-label-caps text-label-caps tracking-[0.2em] text-on-surface">BECAUSE IT'S THERE</span>
+</div>
+<div class="flex-grow"></div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#concept">01 · CONCEPT</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-primary transition-colors duration-300" href="#origin">02 · ORIGIN</a>
+</nav>
+<button class="material-symbols-outlined text-primary transition-opacity active:opacity-80" data-icon="language">language</button>
+</div>
+</header>
+<main class="relative">
+<!-- Section: COVER -->
+<section class="min-h-screen relative flex flex-col items-center justify-center overflow-hidden px-gutter">
+<div class="absolute inset-0 z-0 flex justify-center">
+<div class="w-px h-full bg-gradient-to-b from-transparent via-structural-line to-transparent opacity-30"></div>
+<div class="absolute inset-0 corridor-gradient"></div>
+</div>
+<div class="relative z-10 text-center space-y-unit max-w-4xl">
+<div class="mb-margin-safe opacity-80">
+<span class="font-label-caps text-label-caps tracking-[0.4em] text-on-surface-variant">AN ART INSTALLATION PROPOSAL</span>
+</div>
+<h1 class="font-display-xl text-[48px] md:text-display-xl text-primary leading-tight">因為光就在那裡</h1>
+<h2 class="font-display-xl text-[32px] md:text-display-xl text-primary opacity-90 mt-4">BECAUSE IT'S THERE</h2>
+<div class="pt-section-gap flex flex-col items-center space-y-4 animate-pulse">
+<span class="font-label-caps text-label-caps text-on-surface-variant">SCROLL TO ENTER</span>
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="arrow_downward">arrow_downward</span>
+</div>
+</div>
+<div class="absolute left-8 bottom-8 hidden md:block">
+<p class="font-label-caps text-label-caps rotate-90 origin-left text-on-surface-variant opacity-30">© 2024 CURATORIAL FRAMEWORK</p>
+</div>
+</section>
+<!-- Section: 01 CONCEPT -->
+<section class="py-section-gap px-gutter flex flex-col items-center justify-center min-h-screen bg-transparent relative overflow-hidden" id="concept">
+<!-- Layer 2: Depth Starfield -->
+<div aria-hidden="true" class="absolute inset-0 pointer-events-none" id="starfield">
+<div class="star-layer" id="stars-near"></div>
+<div class="star-layer" id="stars-mid"></div>
+<div class="star-layer" id="stars-far"></div>
+</div>
+<div class="max-w-[800px] w-full space-y-margin-safe">
+<div class="flex items-center gap-4">
+<span class="font-label-caps text-label-caps text-primary">01 · CONCEPT</span>
+<div class="h-px w-24 bg-structural-line"></div>
+</div>
+<div class="space-y-10 border-l border-structural-line pl-12 max-w-2xl relative z-10">
+<p class="font-body-lg text-body-lg text-on-surface leading-loose">美永遠不會提前通知。</p>
+<p class="font-body-lg text-body-lg text-on-surface leading-loose">它只是在某個早晨，某個你本來只是路過的地方，<br/>突然落下來。</p>
+<p class="font-body-lg text-body-lg text-on-surface leading-loose">你不知道該怎麼形容，<br/>但你停下來了。</p>
+<p class="font-body-lg text-body-lg text-on-surface leading-loose">你想留在這裡。<br/>你想告訴所有人，你看到了這些。</p>
+<p class="font-body-lg text-body-lg text-on-surface leading-loose">這個廊道，就是為了那個停下來的瞬間而存在。<br/>光一直在那裡。<br/>走進來的人，帶走自己的那一份。</p>
+<p class="font-emphasis-italic text-emphasis-italic text-on-surface-variant italic mt-8">Because It's There.</p>
+</div>
+</div>
+</section>
+<!-- Section: 02 ORIGIN -->
+<section class="py-section-gap px-gutter bg-surface-container-lowest/40 relative overflow-hidden" id="origin">
+<!-- Layer 3: Precision Architectural Lighting -->
+<div class="origin-bg-texture"></div>
+<div aria-hidden="true" class="vertical-lamp-container hidden md:flex">
+<div class="vertical-lamp"><div class="wall-reflection"></div></div>
+<div class="vertical-lamp"><div class="wall-reflection"></div></div>
+<div class="vertical-lamp"><div class="wall-reflection"></div></div>
+</div>
+<div class="max-w-[1000px] mx-auto relative z-10">
+<div class="flex items-center gap-4 mb-margin-safe">
+<span class="font-label-caps text-label-caps text-primary">02 · ORIGIN</span>
+<div class="h-px w-24 bg-structural-line"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-margin-safe mb-section-gap">
+<div class="space-y-8">
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">起源<br/>The Origin</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-loose">
+直到人終於能夠察覺的那一刻起，周圍的美才終於能被發現。本企劃旨在鼓勵人群將注意力從遙遠的雲端，拉回眼前的景色與身旁的人。在採光良好的大巨蛋B1中，那偌大的空間疏通著上班人潮，一處強烈日光照下，炙熱卻動人，若繼續深入，是尚未開燈的暗處，僅有的牆壁燈管，努力的指引前路。無差別的光線，始終平等地灑落予我們，我們卻鮮少去注意。
+</p>
+</div>
+<div class="relative aspect-square bg-deep-shadow border border-structural-line overflow-hidden">
+<img alt="Light Beam Installation" class="w-full h-full object-cover mix-blend-luminosity opacity-40 hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVK9cPgJe0kiloDdx9b6NHQboFY06UCbmHDpwDMBeouoaAp9yiYjsBKz3sD-tkP0TzIWDeSMfy1vQBJHrhvNCyQiTx_hzdhJJsXdSqgADjDFs7QJwEPycySQt6IP6LApzTGA92aTtgB9ocwTUORi687SpauG0OWj-nk_jktDu2s9OfV-C1xNfiC7E4vLyKFs2vg2MmN9BQwf6dJJA7ZclvY55eZCE_JS0ElKZbN3eVb0pr0Sp12SGJIWz36zXHJHjsoOkCQ-vL9m9E"/>
+<div class="absolute bottom-4 left-4 font-label-caps text-[10px] text-on-surface-variant tracking-widest">FIG. 01 INSTALLATION MOCKUP</div>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="border border-structural-line p-card-padding flex flex-col justify-between aspect-square hover:bg-surface-container transition-colors duration-500 group">
+<span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-surface-tint">U.S. SURGEON GENERAL, 2023</span>
+<div class="space-y-4">
+<span class="font-display-xl text-[64px] text-primary">50%</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">美國成年人表示曾長期感到孤獨，且這個數字在疫情之前便已如此</p>
+</div>
+</div>
+<div class="border border-structural-line p-card-padding flex flex-col justify-between aspect-square hover:bg-surface-container transition-colors duration-500 group">
+<span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-surface-tint">U.S. SURGEON GENERAL, 2023</span>
+<div class="space-y-4">
+<span class="font-display-xl text-[64px] text-primary">2×</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">每日使用社群媒體超過兩小時者，感到社交孤立的機率是輕度使用者的兩倍以上</p>
+</div>
+</div>
+<div class="border border-structural-line p-card-padding flex flex-col justify-between aspect-square hover:bg-surface-container transition-colors duration-500 group">
+<span class="font-label-caps text-label-caps text-on-surface-variant group-hover:text-surface-tint">HARVARD GRADUATE SCHOOL</span>
+<div class="space-y-4">
+<span class="font-display-xl text-[64px] text-primary">65%</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">在感到孤獨的人當中，超過六成表示自己與周遭人事物「根本上是脫節的」</p>
+</div>
+</div>
+</div>
+<div class="mt-margin-safe border-t border-structural-line pt-margin-safe max-w-2xl">
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-loose">
+這不難理解。手機給我們的，是一種<span class="text-primary">短暫卻無法真正包容人的虛假歸屬感</span>。它讓我們以為自己在連結，卻讓我們離真實的彼此越來越遠。
+</p>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-loose mt-6">
+我們並不缺少連結的渴望。我們只是太習慣盯著一塊發光的玻璃，而忘記抬起頭來。
+</p>
+</div>
+</div>
+</section>
+<div class="flex justify-center py-gutter">
+<span class="font-body-lg text-body-lg text-on-surface-variant opacity-20 tracking-tighter">═════════════</span>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-center items-center gap-12 pb-8 bg-transparent pointer-events-none">
+<div class="flex gap-12 pointer-events-auto bg-deep-shadow/80 backdrop-blur-md px-8 py-4 rounded-full border border-structural-line">
+<button class="material-symbols-outlined text-on-surface-variant opacity-50 hover:opacity-100 transition-opacity active:scale-90" data-icon="arrow_downward">arrow_downward</button>
+<button class="material-symbols-outlined text-primary scale-110 active:scale-90" data-icon="share">share</button>
+<button class="material-symbols-outlined text-on-surface-variant opacity-50 hover:opacity-100 transition-opacity active:scale-90" data-icon="fullscreen">fullscreen</button>
+</div>
+</nav>
+<!-- NavigationDrawer -->
+<div class="fixed inset-y-0 left-0 z-[60] -translate-x-full transition-transform duration-500 ease-in-out bg-surface-container-lowest h-full w-4/5 max-w-sm border-r border-structural-line p-margin-safe flex flex-col space-y-8" id="drawer">
+<div class="flex justify-between items-center mb-12">
+<span class="font-label-caps text-label-caps text-on-surface">THE CORRIDOR</span>
+<button class="material-symbols-outlined text-on-surface" onclick="toggleDrawer()">close</button>
+</div>
+<nav class="flex flex-col space-y-8">
+<a class="text-primary font-bold border-l-2 border-primary pl-4 font-body-lg text-body-lg" href="#concept">01 · CONCEPT</a>
+<a class="text-on-surface-variant pl-4 hover:bg-surface-container-high transition-all font-body-lg text-body-lg" href="#origin">02 · INSTALLATION</a>
+<a class="text-on-surface-variant pl-4 hover:bg-surface-container-high transition-all font-body-lg text-body-lg" href="#">03 · SPECIFICATIONS</a>
+<a class="text-on-surface-variant pl-4 hover:bg-surface-container-high transition-all font-body-lg text-body-lg" href="#">04 · CONTACT</a>
+</nav>
+</div>
+<script>
+        function toggleDrawer() {
+            const drawer = document.getElementById('drawer');
+            drawer.classList.toggle('-translate-x-full');
+        }
+        document.querySelector('[data-icon="menu"]').addEventListener('click', toggleDrawer);
+
+        // ── Optimized Multi-Layer Starfield Generation ──
+        function generateStars(containerId, count, minSize, maxSize, opacityBase) {
+          const container = document.getElementById(containerId);
+          if (!container) return;
+          for (let i = 0; i < count; i++) {
+            const s = document.createElement('div');
+            s.className = 'star-particle';
+            const sz = (Math.random() * (maxSize - minSize) + minSize).toFixed(2);
+            s.style.cssText = `
+              width:${sz}px; height:${sz}px;
+              left:${(Math.random()*100).toFixed(1)}%;
+              top:${(Math.random()*100).toFixed(1)}%;
+              opacity:${opacityBase};
+              --sd:${(Math.random()*5+3).toFixed(1)}s;
+              --glow:${(Math.random()*3+1).toFixed(1)}px;
+              animation-delay:-${(Math.random()*8).toFixed(1)}s;
+            `;
+            container.appendChild(s);
+          }
+        }
+        // Parallax depth: Far (small, dim), Mid, Near (larger, brighter)
+        generateStars('stars-far', 60, 0.5, 1.5, 0.3);
+        generateStars('stars-mid', 30, 1.5, 3.0, 0.5);
+        generateStars('stars-near', 10, 3.0, 6.0, 0.8);
+
+        // ── Scroll reveal ──
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section > div').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            revealObserver.observe(el);
+        });
+    </script>
+</body></html>
